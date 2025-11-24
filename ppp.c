@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main() {
+    int i, j, space, n = 4;
+
+
+     for(i = n - 1; i >= 1; i--) {
+        for(space = 1; space <= n - i; space++) {
+            printf(" ");
+        }
+        for(j = 1; j <= 2 * i - 1; j++) {
+            printf(" %c ",64+j);
+        }
+        printf("\n");
+    }
+
+}

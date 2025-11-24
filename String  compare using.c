@@ -1,0 +1,21 @@
+#include<stdio.h>
+#include<string.h>
+
+int main()
+{
+    char str1[] = "Nahid Developer";
+    char str2[] = "Nahid Developer";
+
+    int d = strcmp(str1, str2);
+
+    if(d == 0)
+    {
+        printf("Strings are equal\n");
+    }
+    else
+    {
+        printf("Strings are not equal\n");
+    }
+
+    return 0;
+}
